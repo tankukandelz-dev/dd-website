@@ -6,4 +6,4 @@
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"ja","s":["edit","restaurants"]},"h":131184,"c":"$Q2"}]]
-0:{"b":"HkzIw9-fMLiyUHDEUiFxJ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"ApuJDBpsaU4fMAtrLsQRe","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
