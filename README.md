@@ -35,9 +35,9 @@ Anything marked "This is only a sample" is hidden from visitors.
 
 ## Put it online
 
-The website is served by GitHub Pages from the `main` branch of `tankukandelz-dev/dd-website`, at https://dd-osaka.co.jp. This project is on the `source` branch.
+The website is served by GitHub Pages from the `main` branch of `tankukandelz-dev/dd-website`, at https://dd-osaka.jp. This project is on the `source` branch.
 
-1. Change the project, then run `NEXT_PUBLIC_SITE_URL=https://dd-osaka.co.jp npm run build:static`.
+1. Change the project, then run `NEXT_PUBLIC_SITE_URL=https://dd-osaka.jp npm run build:static`.
 2. Replace the files on `main` with the contents of the `out` folder. Keep the `.nojekyll` and `CNAME` files there: `CNAME` holds the web address.
 
 The daily book lives in its own repository and is not affected.
